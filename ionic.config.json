@@ -1,0 +1,7 @@
+{
+  "name": "travel-tourism-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
